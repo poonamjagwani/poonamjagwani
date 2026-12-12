@@ -1,7 +1,7 @@
 # Hi, I'm Poonam 👋
 
 **Technical Lead at TELUS** · building full-stack products at scale and hands-on AI applications
-📍 Pune, India (lived in Vancouver, Canada from 2015 to 2024) · 💼 [LinkedIn](https://www.linkedin.com/in/poonam-j-aa935519/)
+📍 Toronto, Canada (lived in Vancouver, Canada from 2015 to 2024) · 💼 [LinkedIn](https://www.linkedin.com/in/poonam-j-aa935519/)
 
 ---
 
