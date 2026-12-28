@@ -81,13 +81,6 @@ A tool that extracts data from PDFs, such as health reports, and returns it as s
 
 ---
 
-## 📊 GitHub stats
-
-![Poonam's GitHub stats](https://github-readme-stats.vercel.app/api?username=poonamjagwani&show_icons=true&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=poonamjagwani&layout=compact&hide_border=true)
-
----
-
 ## 🤝 Let's connect
 
 I'm always happy to talk about leading distributed engineering teams, agentic workflows, RAG and practical AI engineering. Reach out on [LinkedIn](https://www.linkedin.com/in/poonam-j-aa935519/).
